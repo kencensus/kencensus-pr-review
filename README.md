@@ -69,6 +69,11 @@ node "$COMPANION" setup --json   # want "ready": true and "loggedIn": true
 
 ## Caveats
 
+- The skill pins Claude's side to Fable 5.2 at `xhigh` effort (`model` /
+  `effort` in `SKILL.md`). The model switch applies only when you type
+  `/kencensus-pr-review`; if Claude picks the skill up from a plain-language
+  request, it stays on the session model. Codex uses whatever
+  `~/.codex/config.toml` sets.
 - Codex runs shell commands during review, including executing the code under
   review — only point it at code you would be willing to run.
 - Each review/debate call is a fresh Codex thread; expect one to a few

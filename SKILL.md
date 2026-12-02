@@ -1,6 +1,8 @@
 ---
 name: kencensus-pr-review
 description: Consensus PR review by two independent reviewers — Claude Code and Codex each review the diff, cross-examine each other's findings, and output a ranked list of PR comments (consensus and contested) plus a list of debunked comments. Use when asked to run kencensus, kencensus review, consensus review, or to review a PR/branch with both Claude and Codex.
+model: claude-fable-5-2
+effort: xhigh
 ---
 
 # Kencensus PR Review
